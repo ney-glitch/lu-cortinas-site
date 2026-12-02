@@ -42,7 +42,7 @@ button {
   --taupe: #9f8f7f;
   --castanho: #6d5e4f;
   --grafite: #2e2d29;
-  --serif: var(--fonte-serif), "Didot", Georgia, serif;
+  --serif: var(--fonte-serif), Georgia, serif;
   --sans: var(--fonte-sans), "Helvetica Neue", Arial, sans-serif;
   --margem: clamp(1.25rem, 5vw, 4.5rem);
   --largura: 76rem;
@@ -64,8 +64,8 @@ h2,
 h3 {
   font-family: var(--serif);
   font-weight: 500;
-  /* tamanho óptico menor deixa os traços finos da Bodoni mais encorpados e legíveis */
-  font-variation-settings: "opsz" 24;
+  /* Fraunces: SOFT suaviza as serifas, WONK 0 mantém as letras retas e fáceis de ler */
+  font-variation-settings: "SOFT" 30, "WONK" 0;
   line-height: 1.08;
   letter-spacing: -0.01em;
   text-wrap: balance;
@@ -148,7 +148,7 @@ summary:focus-visible {
 .marca span {
   font-family: var(--serif);
   font-weight: 500;
-  font-variation-settings: "opsz" 24;
+  font-variation-settings: "SOFT" 30, "WONK" 0;
   font-size: 1.35rem;
   line-height: 1.1;
 }
@@ -586,6 +586,9 @@ main > section.orcamento {
   }
   .luz-midia {
     border-radius: 4rem 4rem 0 0;
+  }
+  h3 {
+    font-size: 1.25rem;
   }
 }
 

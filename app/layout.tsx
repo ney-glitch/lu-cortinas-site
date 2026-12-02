@@ -5,8 +5,8 @@ import { site } from "@/site.config";
 import { Rastreamento } from "@/components/Rastreamento";
 import "./globals.css";
 
-// Fontes servidas pelo próprio site (sem depender do Google Fonts): Bodoni Moda e Jost, licença OFL
-const serif = localFont({ src: "./fonts/bodoni-moda.woff2", variable: "--fonte-serif", display: "swap", weight: "400 900" });
+// Fontes servidas pelo próprio site (sem depender do Google Fonts): Fraunces e Jost, licença OFL
+const serif = localFont({ src: "./fonts/fraunces.woff2", variable: "--fonte-serif", display: "swap", weight: "100 900" });
 const sans = localFont({ src: "./fonts/jost.woff2", variable: "--fonte-sans", display: "swap", weight: "100 900" });
 
 export const metadata: Metadata = {
