@@ -56,10 +56,11 @@ export function registrarConversao(evento: Evento, extra: Record<string, string>
   const eventId = novoId();
   const origem = lerOrigem();
 
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({ event: evento, event_id: eventId, pagina: window.location.pathname, ...extra });
-
   const { nome, ...resto } = extra;
+
+  // Dados pessoais (nome) nunca vão para o dataLayer: as políticas do Google proíbem PII no GA4/Ads.
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: evento, event_id: eventId, pagina: window.location.pathname, ...resto });
   const corpo = {
     p_site_slug: site.slug,
     p_evento: evento,
