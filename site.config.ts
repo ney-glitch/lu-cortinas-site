@@ -4,7 +4,7 @@
 
 export const site = {
   slug: "lu-cortinas", // igual ao slug na tabela public.sites do Supabase
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://lu-cortinas.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.lucortinasepersianas.com.br",
   nome: "Lu Ateliê",
   nomeCompleto: "Lu Ateliê Cortinas e Persianas",
   cidade: "Porto Velho",
